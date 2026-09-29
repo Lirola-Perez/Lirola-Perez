@@ -1,12 +1,15 @@
 # Juan Miguel Lirola Pérez  
-### Computational Workflows | Engineering Simulation, Energy & Software-Oriented Work
+### Computational Architect | Physical Simulation & Applied AI
 
 Welcome to my GitHub profile.
 
-I am an **Architect with an M.Sc. in Building Structures and a Ph.D. in Architecture**, with applied experience in **simulation-driven workflows and software tools for energy efficiency**.
+STEM Ph.D. and Software Engineer with 9 years of professional experience developing modular numerical models, physical simulation tools, and data pipelines. Augmented with an intensive MLOps & Applied AI specialization covering containerized pipelines, API services, and cloud workflows.
 
-My work focuses on bridging **engineering domain knowledge** and **computational methods**, translating complex technical problems into structured, reproducible workflows. I have experience with MATLAB, LaTeX, Lua, SQL, and scripting, and I am currently expanding my programming skills in Python to strengthen software-oriented workflows.
+My work bridges **engineering domain knowledge** and **computational methods**—translating complex technical problems into structured, reproducible software workflows. I combine deep domain expertise in thermal dynamics, building physics, and energy efficiency with robust software architecture in Python and MATLAB.
 
+### 🛠 Stack & Tools
+- **Languages:** Python, MATLAB, PostgreSQL, Lua, LaTeX
+- **Engineering & AI:** Data Pipelines, MLOps, Containerization (Docker), API Development, Physical Simulation
 ---
 
 ## 🗂 Repository Showcase
@@ -28,7 +31,7 @@ Each project includes:
 
 ## 🎯 Professional Focus
 
-I am interested in roles where **computational workflows, simulation, and software-oriented problem solving intersect**, particularly in analytically focused or modeling-driven environments.  
+I am interested in roles where **machine learning, simulation, and software-oriented problem solving intersect**, particularly in analytically focused or modeling-driven environments.  
 I enjoy technically challenging problems and developing solutions that are **robust, structured, and reproducible**.
 
 ---
