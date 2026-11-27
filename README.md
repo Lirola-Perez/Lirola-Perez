@@ -14,7 +14,8 @@ My work bridges **engineering domain knowledge** and **computational methods**â€
 
 ## ðŸ—‚ Repository Showcase
 
-### WORK IN PROGRESS -> public soon
+### WORK IN PROGRESS:
+- E2E Machine Learning Portfolio Project (PoC): E2E Energy Performance Building-Simulation Predictor
 
 ### Other Projects
 This repository also contains:
